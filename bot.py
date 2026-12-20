@@ -2,8 +2,8 @@ import os
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Application, CommandHandler, ContextTypes
 
-TOKEN = os.environ["9075418627:AAGUvexaGy23ylzZe4yAwI4hlVIzV6EP3W0"]
-CHANNEL_LINK = os.environ["https://t.me/+iZFTURupIR01YzIx"]
+TOKEN = os.environ["BOT_TOKEN"]
+CHANNEL_LINK = os.environ["CHANNEL_LINK"]
 
 MESSAGE = "Namaste! 📈 Trader Naaz ke official bot mein swagaat hai.\n\nNeeche Join Now button dabakar hamare Telegram channel se judein. 📊💹"
 
